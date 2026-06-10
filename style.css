@@ -1,0 +1,56 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* --- Загальні стилі --- */
+div.hello p,
+div.hello2 p,
+div.hello3 p {
+    color: whitesmoke;
+    font-size: 40px;
+    padding: 40px;
+    text-align: center;
+}
+
+div.hello,
+div.hello2,
+div.hello3 {
+    background-color: black;
+}
+
+/* --- Зображення --- */
+.img {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.img1, .img2, .img3 {
+    width: 450px;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* --- МОБІЛЬНИЙ --- */
+@media (max-width: 768px) {
+
+    div.hello p,
+    div.hello2 p,
+    div.hello3 p {
+        font-size: 20px;
+        padding: 20px;
+    }
+
+    .img {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .img1, .img2, .img3 {
+        width: 100%;
+        height: 220px;
+        margin-bottom: 10px;
+    }
+}
